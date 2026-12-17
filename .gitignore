@@ -1,0 +1,18 @@
+# Built programs
+attendance_tracker
+attendance_tracker_audit
+attendance_tracker_san
+attendance_tracker_ubsan
+*.exe
+*.o
+
+# Unit test binaries
+tests/test_record
+tests/test_search
+tests/test_sort
+tests/test_hash
+tests/test_dc_greedy
+test_record_tmp.txt
+
+# Editor files
+.vscode/
