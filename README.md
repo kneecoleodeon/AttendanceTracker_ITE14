@@ -138,21 +138,6 @@ Search and hash functions report comparison and probe counts via their output po
 
 Blank lines and lines starting with `#` are ignored. Status values are `P` (present), `A` (absent), or `L` (late).
 
-## Rubric checklist (100 points)
-
-| Criterion                                         | Outcome         |      Weight | Status   | Deliverables                                                            |
-| ------------------------------------------------- | --------------- | ----------: | -------- | ----------------------------------------------------------------------- |
-| 1. Searching and runtime decision framework       | CO2 (PO1, PO2)  |      20 pts | Complete | `search.c`, `test_search.c`, `search_breakeven.csv`                     |
-| 2. Sorting implementations and instrumentation      | CO2 (PO2)       |      20 pts | Complete | `sort.c`, `test_sort.c`, `sort_metrics.csv`                             |
-| 3. Hashing and load-factor evaluation             | CO2 (PO2)       |      15 pts | Complete | `hash.c`, `test_hash.c`, `hash_load.csv`                                |
-| 4. Divide-and-conquer vs. greedy comparison       | CO2 (PO1, PO2)  |      15 pts | Complete | `dc_greedy.c`, `test_dc_greedy.c`, `dc_vs_greedy.csv`                   |
-| 5. Asymptotic derivations and empirical alignment | CO3 (PO1)       |      20 pts | Complete | `docs/report.docx`, `docs/report.md`                                    |
-| 6. Modular architecture, report, and defense      | CO2 / CO3 (PO3) |      10 pts | Partial  | `engine.h`, `docs/report.docx`, `ITE14_Attendance_Tracker_Defense.pptx` |
-| **Total**                                         | CO2 75 / CO3 25 | **100 pts** | Partial  | Technical deliverables complete; fill in member names and reflections   |
-
-Before submitting, add member names and reflections in this file, `docs/report.md` / `docs/report.docx`,
-and Slide 1 of `docs/ITE14_Attendance_Tracker_Defense.pptx`.
-
 ## Team rules
 
 1. Everyone uses the shared `AttendanceRecord` struct and opaque handles from `include/`.
